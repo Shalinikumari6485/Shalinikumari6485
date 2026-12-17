@@ -117,11 +117,6 @@ A smart shopping platform concept focused on helping users discover deals and co
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shalinikumari6485&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </div>
 
-🐍 Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Shalinikumari6485/Shalinikumari6485/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
-</div>
 
 ## 🤝 Let's Connect!
 
