@@ -102,6 +102,26 @@ A smart shopping platform concept focused on helping users discover deals and co
 \<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Shalinikumari6485&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Shalinikumari6485\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 
+📊 GitHub Stats
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shalinikumari6485&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shalinikumari6485&layout=compact&theme=tokyonight&hide_border=true" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=Shalinikumari6485&theme=tokyonight&hide_border=true" />
+</div>
+
+📈 Contribution Activity
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shalinikumari6485&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</div>
+
+🐍 Contribution Snake
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Shalinikumari6485/Shalinikumari6485/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+</div>
 
 ## 🤝 Let's Connect!
 
